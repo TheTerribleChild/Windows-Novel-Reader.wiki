@@ -44,7 +44,7 @@ You can change how often to check for updates. New chapter texts and audios can 
 
 ![Settings](https://lh5.googleusercontent.com/sSufSOJwIxOlmFkRSivxyFFIyZNrmwb_mvUm3mVfMyMn2C94vV433OIMpN5YLKro_uO_6aOXQiDdJqw=w1366-h662-rw)
 
-You can select which voice to use for specific language. To get more voices, you must install those voice onto your computer.
+You can select which voice to use for specific language. To get more voices, you must install those voice onto your computer. At the moment, only Chinese Mandarin will work. This is still work in progress.
 
 ![Text To Speech Voice Selection](https://lh3.googleusercontent.com/aSdHe380Pl6MF8GSIEWpITioC--ClWy7xz11NfLEh40uVuk8yFB23zgtopcCzUiJyWRbg0K7rgTfZAw=w1366-h662-rw)
 
