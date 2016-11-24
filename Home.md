@@ -11,13 +11,15 @@ Options available for each novel.
 
 ![Novel Options](https://lh3.googleusercontent.com/u2SpiPNWQTMVExhwJ5WZKCqBwraxROYdrsYJfA2hX9CAI7zexZEwo_3ZSPwjPs1SY3tEluequTpz9H4=w1366-h662-rw)
 
-Active: Automatically checks for update and download chapters.
+Each novels has four possible states that determines the behavior of the management software.
 
-Inactive: Automatically checks for update but will not download chapters.
+Active: Automatically checks for update and download new chapters.
 
-Completed: Will not check for updates or download chapters.
+Inactive: Automatically checks for update but will not download new chapters.
 
-Dropped: Places the novel in the bottom of list. Will not check for updates or download chapters.
+Completed: Will not check for updates or download chapters. This option is used for when the novel has been completed and no further chapters will be posted.
+
+Dropped: Places the novel in the bottom of list. Will not check for updates or download chapters. 
 
 ![Novel Options](https://lh6.googleusercontent.com/4qhpmFRW6jBJ4vfM_dGcKuMTEEw8ZGYsHjsy9cuhhxOriMVHe5Z4QUvsbjjb18IjupPblunM0YNZbxM=w1366-h662-rw)
 
