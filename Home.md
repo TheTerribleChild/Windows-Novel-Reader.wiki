@@ -50,7 +50,7 @@ You can select which voice to use for specific language. To get more voices, you
 
 ## Chapter Reader ##
 
-You can navigate and read different chapters. Chapters that has been finished reading are marked green. Blue means that you can listen to those chapters. Yellow means that only the text is available. Red means that no text is available. You can manually edit the chapters that are not available or redownload them from a different source. You can manually add chapters to the text to speech queue.
+You can navigate and read different chapters. Chapters that has been finished reading are marked green. Blue means that you can listen to those chapters. Yellow means that only the text is available. Red means that no text is available. You can manually edit the chapters that are not available/incorrect or redownload them from a different source you have specified beforehand. You can manually add chapters to the text to speech queue.
 
 ![Reader](https://lh5.googleusercontent.com/6F3VAoMw7KCv4cj5cx2he5yKGvo9j1x5IxfGLxyctAfAbMtVMEI4naHzKeyjINHbiJizBM9iO7I5QRM=w1366-h662-rw)
 
