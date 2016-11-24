@@ -2,7 +2,7 @@ Welcome to the Windows-Novel-Reader wiki!
 
 # Purpose #
 
-Here are some pretty screenshots.
+The purpose of this program is to be able to keep track and get updates from all the web novels I read/listen to from various sources. The program is strongly integrated with text to speech to make audio files for any novels. This is a workaround for me not being able to read Chinese.
 
 ## The main screen.
 ![Main Screen](https://lh6.googleusercontent.com/_O1qeECrb-opk2lWgHKZnIQEfBuZPdqxiJ2vBk1FdLodXff0QX4UoRcpGwYcf_hX3_Nj7MBpSf1XZ2s=w1366-h662-rw)
